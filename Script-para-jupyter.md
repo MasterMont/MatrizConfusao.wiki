@@ -66,7 +66,7 @@ def get_confusion_matrix(reais, preditos, labels):
 get_confusion_matrix(reais=valores_reais, preditos=valores_preditos, labels=[1,0])
 # array([[3, 1], [2, 4]])
 
-# valores 
+#valores 
 tp = 3 
 fp = 1
 fn = 2
@@ -91,3 +91,9 @@ precisão1
 #precisao variavel 2
 precisão2 = (tn / (tn + fp))
 precisão2
+
+#calculo F1 variavel 1
+F1_variavel1 = (2*precisão1*recall1/precisão1*recall1)
+
+#calculo F1 variavel 2
+F1_variavel2 = (2*precisão2*recall2/precisão2*recall2)
