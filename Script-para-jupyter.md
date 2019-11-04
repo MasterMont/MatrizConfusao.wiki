@@ -4,7 +4,7 @@ Script para resolução de matriz de confusão!
 
 import numpy as np
 
-# 1 para grávida, 0 para não grávida
+#1 para grávida, 0 para não grávida
 valores_reais    = [1, 0, 1, 0, 0, 0, 1, 0, 1, 0]
 valores_preditos = [1, 0, 0, 1, 0, 0, 1, 1, 1, 0]
 
